@@ -6,7 +6,7 @@ Flexible loan term and payment counts.
 Clean table output for easy view in the console.
 User interactive prompts and clear summary report.
 
-## How to Use
+## How-to-Use
     1. Clone the repository
     2. Run the amortization_schedule.py file
     3. Enter your loan amount, annual interest rate and period details
